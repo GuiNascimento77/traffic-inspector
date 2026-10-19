@@ -9,7 +9,7 @@
 - [x] README, licença MIT, contribuição, segurança e documentação técnica.
 - [x] Workflow CI e 2 testes Playwright mantidos; execução local aprovada.
 - [x] Telas carregadas sob demanda; build sem aviso de chunk >500 kB.
-- [ ] Publicação do código e verificação do workflow remoto.
+- [x] Código publicado no GitHub; CI remoto aprovado para o commit 896cb0a (run 39182370287).
 
 Prévia funcional entregue. Build, lint, typecheck web, testes unitários e Playwright aprovados localmente. E2E verificou ausência das strings privadas nas requisições observadas, não é auditoria de segurança independente. Aviso de depreciação module.register() não bloqueante.
 
