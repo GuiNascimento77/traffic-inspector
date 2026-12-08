@@ -10,7 +10,8 @@ export default defineConfig({
   webServer: {
     command: "bun run dev",
     url: `http://localhost:${ports.website}`,
-    reuseExistingServer: !process.env.CI,
+    // Nunca reutilizar outro projeto que esteja servindo na mesma porta.
+    reuseExistingServer: false,
     timeout: 120_000,
   },
   projects: [
